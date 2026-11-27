@@ -1,0 +1,10 @@
+**/target/
+*.log*
+.idea/
+.vscode/
+*.iml
+__pycache__/
+node_modules/
+.env*
+*.pem
+*.key
